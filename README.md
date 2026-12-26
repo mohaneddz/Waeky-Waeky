@@ -121,6 +121,4 @@ npm run tauri build
 
 ## 📄 License
 
-[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-
-Licensed under **MIT License** – see the [LICENSE](LICENSE) file.
+This project is source-available under the [MITNC-1.0](LICENSE) (MIT + NO CLAUDE). It is not an OSI open source license.
